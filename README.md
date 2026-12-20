@@ -1,21 +1,56 @@
 # Mohammed Salman Alkhumayri
 
-🎓 AI Graduate from Imam Abdulrahman Bin Faisal University (IAU)  
-💡 Specializing in Natural Language Processing, Deep Learning, and AI for real-world applications
+Software Developer at Imam Abdulrahman Bin Faisal University (IAU), Deanship of Scientific Research.
+AI graduate from IAU.
 
-## 🔧 Projects
+I build web systems for the deanship and administer the university's Pure (Elsevier) research platform.
+I also work with machine learning, LLMs and research data.
 
-### 🤖 [GPT-2 Fine-Tuning on OpenWebText](https://github.com/Mohammed-Alkhumayri/gpt2-finetuning-openwebtext)
-Fine-tunes GPT-2 on a custom OpenWebText subset with HuggingFace’s Trainer API, achieving lower perplexity and improved generation quality.
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-### 💬 [Amazon Sentiment Analysis](https://github.com/Mohammed-Alkhumayri/amazon-sentiment-analysis)
-Classifies Amazon smartphone reviews using TextBlob and visualizes customer sentiment.
+## Skills
 
-### 📈 [Stock Price Prediction with LSTM](https://github.com/Mohammed-Alkhumayri/stock-price-prediction-lstm)
-Uses LSTM networks to forecast Saudi stock trends based on real financial data.
+- **Programming:** C#, Python, SQL, JavaScript
+- **Web:** ASP.NET Core MVC, Razor Pages, Entity Framework Core, Dapper, ASP.NET Core Identity
+- **Databases:** Oracle, SQL Server
+- **AI and data:** scikit-learn, CatBoost, pandas, NumPy, PyTorch, Hugging Face Transformers, LLMs, Ollama, LangChain, LlamaIndex, Chroma, RAG, fuzzy matching
+- **Tools:** Git, GitHub, Visual Studio, VS Code, DBeaver, Excel, Figma, XML
+- **Systems:** Pure (Elsevier)
 
----
+## Work projects
 
-📫 Contact: 7moood76business@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/mohammed-alkhumayri)
+These were built for IAU. The code belongs to the university, so there are no links.
 
+- **IRB submission system** (ASP.NET Core MVC, C#, Oracle, Dapper).
+  Handles research ethics applications from submission to approval certificate. 6 user roles, multiple reviewers, review rounds, audit trail and PDF export.
+- **Research award platform** (ASP.NET Core 9, EF Core, SQL Server).
+  5-stage review workflow, weighted scoring and automatic PDF reports. Hosted on the university network.
+- **Local LLM report generator** (Python, Ollama).
+  Drafts new reports in the style of past ones using retrieval.
+- **Student dropout prediction** (CatBoost).
+  Trained on about 51,000 student-term records.
+- **Pure data work.**
+  Matched 665 researcher records to Scopus IDs across two messy Excel files with fuzzy matching. Built XML bulk imports and a master dataset of 820+ records.
+
+## Personal projects
+
+- **[GPT-2 Fine-Tuning on OpenWebText](https://github.com/Mohammed-Alkhumayri/gpt2-finetuning-openwebtext)**
+  Fine-tunes GPT-2 on an OpenWebText subset with the Hugging Face Trainer API, with lower perplexity and better generation quality.
+- **[Amazon Sentiment Analysis](https://github.com/Mohammed-Alkhumayri/amazon-sentiment-analysis)**
+  Classifies Amazon smartphone reviews with TextBlob and visualizes customer sentiment.
+- **[Stock Price Prediction with LSTM](https://github.com/Mohammed-Alkhumayri/stock-price-prediction-lstm)**
+  Uses LSTM networks to forecast Saudi stock trends from real financial data.
+
+## Contact
+
+- Email: alkhumayrimohammed@gmail.com
+- LinkedIn: [linkedin.com/in/mohammed-alkhumayri](https://www.linkedin.com/in/mohammed-alkhumayri)
