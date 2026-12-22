@@ -44,11 +44,11 @@ These were built for IAU. The code belongs to the university, so there are no li
 ## Personal projects
 
 - **[GPT-2 Fine-Tuning on OpenWebText](https://github.com/Mohammed-Alkhumayri/gpt2-finetuning-openwebtext)**
-  Fine-tunes GPT-2 on an OpenWebText subset with the Hugging Face Trainer API, with lower perplexity and better generation quality.
+  Fine-tunes GPT-2 on 200 OpenWebText articles with the Hugging Face Trainer API, lowering perplexity on unseen articles from 22.8 to 21.4.
 - **[Amazon Sentiment Analysis](https://github.com/Mohammed-Alkhumayri/amazon-sentiment-analysis)**
-  Classifies Amazon smartphone reviews with TextBlob and visualizes customer sentiment.
+  Compares TextBlob, VADER and a trained model on Amazon phone reviews, checked against star ratings.
 - **[Stock Price Prediction with LSTM](https://github.com/Mohammed-Alkhumayri/stock-price-prediction-lstm)**
-  Uses LSTM networks to forecast Saudi stock trends from real financial data.
+  Tests whether an LSTM can predict next-day Saudi stock prices better than a simple guess.
 
 ## Contact
 
